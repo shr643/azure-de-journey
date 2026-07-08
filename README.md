@@ -1,11 +1,7 @@
 # Azure Data Engineer Journey 🚀
 
-## Goal
-Land a Junior Azure Data Engineer role by September 2026
-
 ## About Me
 - Background: IT professional transitioning to Data Engineering
-- Currently: Learning Azure Data Engineering (coaching + self study)
 - Location: Hyderabad, India
 
 ## Tech Stack
